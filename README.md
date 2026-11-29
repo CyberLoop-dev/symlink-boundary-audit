@@ -19,9 +19,9 @@ A read-only Python CLI that walks a chosen directory without following directory
 No hosted demo is configured. Run the project locally using the steps below.
 
 ## 🚀 Quick Start
-1. Run `python -m symlink_boundary_audit ./project`.
-2. Add `--json` for machine-readable findings.
-3. Use `--max-depth 4` to limit traversal depth.
+1. Install the package: `python -m pip install -e .`.
+2. Run `python -m symlink_boundary_audit ./project`.
+3. Add `--json` or `--max-depth 4` to adjust the report.
 
 ## 🧰 Tech Stack
 - Python 3.10+ standard library
